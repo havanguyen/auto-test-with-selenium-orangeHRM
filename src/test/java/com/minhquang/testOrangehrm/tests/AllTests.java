@@ -1,13 +1,13 @@
-package com.mtritran.testOrangehrm.tests;
+package com.minhquang.testOrangehrm.tests;
 
-import com.mtritran.testOrangehrm.core.BaseTest;
-import com.mtritran.testOrangehrm.pages.AddEmployeePage;
-import com.mtritran.testOrangehrm.pages.EmployeeListPage;
-import com.mtritran.testOrangehrm.pages.LoginPage;
-import com.mtritran.testOrangehrm.pages.PIMPage;
-import com.mtritran.testOrangehrm.utils.EmployeeData;
-import com.mtritran.testOrangehrm.utils.EmployeeFactory;
-import com.mtritran.testOrangehrm.utils.TestDataUtil;
+import com.minhquang.testOrangehrm.core.BaseTest;
+import com.minhquang.testOrangehrm.pages.AddEmployeePage;
+import com.minhquang.testOrangehrm.pages.EmployeeListPage;
+import com.minhquang.testOrangehrm.pages.LoginPage;
+import com.minhquang.testOrangehrm.pages.PIMPage;
+import com.minhquang.testOrangehrm.utils.EmployeeData;
+import com.minhquang.testOrangehrm.utils.EmployeeFactory;
+import com.minhquang.testOrangehrm.utils.TestDataUtil;
 import org.testng.Assert;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;

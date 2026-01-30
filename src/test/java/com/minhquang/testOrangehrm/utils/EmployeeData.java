@@ -1,4 +1,4 @@
-package com.mtritran.testOrangehrm.utils;
+package com.minhquang.testOrangehrm.utils;
 
 public class EmployeeData {
     private String firstName;

@@ -1,4 +1,4 @@
-package com.mtritran.testOrangehrm.core;
+package com.minhquang.testOrangehrm.core;
 
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;

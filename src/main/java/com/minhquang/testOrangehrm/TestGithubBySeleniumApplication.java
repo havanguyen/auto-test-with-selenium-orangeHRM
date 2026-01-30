@@ -1,4 +1,4 @@
-package com.mtritran.testOrangehrm;
+package com.minhquang.testOrangehrm;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

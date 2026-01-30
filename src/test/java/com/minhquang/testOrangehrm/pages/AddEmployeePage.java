@@ -1,4 +1,4 @@
-package com.mtritran.testOrangehrm.pages;
+package com.minhquang.testOrangehrm.pages;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;

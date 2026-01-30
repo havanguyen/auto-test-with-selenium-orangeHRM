@@ -8,7 +8,7 @@
 		<version>3.4.12</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.mtritran</groupId>
+	<groupId>com.minhquang</groupId>
 	<artifactId>test-github-by-selenium</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>test-github-by-selenium</name>
